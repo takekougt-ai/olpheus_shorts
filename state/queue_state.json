@@ -43,7 +43,7 @@
     "1zYVFtVLG8QYVZAWkbdKTwmTAD51O4Yw_",
     "1vtUsAb3_BjYVGZpQWd5GPHSyG54PQgM_"
   ],
-  "cursor": 1,
+  "cursor": 2,
   "pending": null,
   "history": [
     {
@@ -956,6 +956,14 @@
       "file_id": "146xGrbdWixCx02dtkMGwZOuJtiD_hD5q",
       "file_name": "shio24.mp4",
       "youtube_video_id": "8EC8SqDHsaQ",
+      "tiktok_publish_id": null
+    },
+    {
+      "posted_at": "2026-12-11T05:46:46.882893+00:00",
+      "cycle": 4,
+      "file_id": "1rrNK50h0x8E4f47L4r3tInwsOFWALfYe",
+      "file_name": "terminal8.mp4",
+      "youtube_video_id": "BWlKc6mXz7Y",
       "tiktok_publish_id": null
     }
   ]
