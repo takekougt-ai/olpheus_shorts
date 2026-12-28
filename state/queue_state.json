@@ -43,7 +43,7 @@
     "1zYVFtVLG8QYVZAWkbdKTwmTAD51O4Yw_",
     "1vtUsAb3_BjYVGZpQWd5GPHSyG54PQgM_"
   ],
-  "cursor": 19,
+  "cursor": 20,
   "pending": null,
   "history": [
     {
@@ -1100,6 +1100,14 @@
       "file_id": "1hSTF1s7hzMUT_HwLWIybyL6FM3kBiXza",
       "file_name": "terminal3.mp4",
       "youtube_video_id": "lti5c635LTM",
+      "tiktok_publish_id": null
+    },
+    {
+      "posted_at": "2026-12-28T22:19:42.293554+00:00",
+      "cycle": 4,
+      "file_id": "1hLpUQpYXNRi9itPFGTnUlT742PXUtrVt",
+      "file_name": "moratoriamu22.mp4",
+      "youtube_video_id": "EgLZe1FkVEs",
       "tiktok_publish_id": null
     }
   ]
